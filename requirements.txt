@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+httpx
+fonttools
+pillow
+numpy
+pydantic
